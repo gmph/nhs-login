@@ -1,0 +1,15 @@
+{
+  "name": "nhs-login",
+  "version": "1.0.0",
+  "description": "Connects an app to NHS from your own computer, so your NHS password stays on it.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": "github:gmph/nhs-login",
+  "exports": "./src/connect.mjs"
+}
